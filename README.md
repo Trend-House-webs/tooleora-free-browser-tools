@@ -2,7 +2,6 @@
 
 **Live Website:** [https://tooleora.online](https://tooleora.online)
 
-# Tooleora — 63 Free Browser-Based Tools (Zero Server Uploads)
 
 Tooleora is a collection of 63 client-side web utilities for everyday tasks. Every tool runs locally inside your web browser using HTML5 Canvas, `pdf-lib`, and native JavaScript—so your files never leave your device, with zero sign-up or paywalls.
 
